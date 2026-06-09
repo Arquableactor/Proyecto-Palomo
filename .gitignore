@@ -427,3 +427,15 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# --- Proyecto Palomo ---
+# Entornos virtuales (NO subir al repo)
+venv/
+.venv/
+env/
+ENV/
+# Editores / IDE
+.idea/
+.vscode/
+# Sistema operativo
+.DS_Store

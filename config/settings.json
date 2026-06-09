@@ -1,0 +1,38 @@
+{
+  "palomo": {
+    "start_enabled": true,
+    "default_state": "disabled",
+    "allow_roaming": false,
+    "allow_follow_cursor": true,
+    "allow_mouse_clicks": false
+  },
+  "behavior": {
+    "movement_speed": 6,
+    "follow_cursor_distance": 30,
+    "follow_smoothing": 0.2,
+    "perch_enabled": true,
+    "perch_after_seconds": 20,
+    "random_perch_points": true
+  },
+  "movement": {
+    "speed_min": 3,
+    "speed_max": 7,
+    "wander_seconds_min": 5,
+    "wander_seconds_max": 12,
+    "idle_seconds_min": 3,
+    "idle_seconds_max": 8,
+    "perch_seconds_min": 8,
+    "perch_seconds_max": 20,
+    "prob_wander": 0.6,
+    "prob_perch": 0.4,
+    "min_target_distance": 80,
+    "edge_margin": 20,
+    "scared_speed": 18
+  },
+  "ui": {
+    "pet_size": 38,
+    "always_on_top": true,
+    "click_through": true,
+    "opacity": 0.95
+  }
+}
